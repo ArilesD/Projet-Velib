@@ -6,9 +6,27 @@ Les cartes montrent les stations, leurs voisines et les zones géométriquement 
 
 **Outils :** Python, Folium, NumPy et SciPy.
 
-## Aperçu du projet
+## Aperçus du projet
 
-![Cartes de Delaunay, de Kruskal et de Voronoï sur les 1 473 stations.](docs/presentation.gif)
+Les trois vues utilisent les mêmes stations enregistrées le 20 janvier 2025.
+
+### Repérer les stations voisines
+
+La triangulation de **Delaunay** relie les stations voisines par des triangles. Les points représentent les stations ; leur couleur dépend de leur capacité et de leur nombre de voisines.
+
+![Stations Vélib’ et triangulation de Delaunay.](docs/delaunay-velib.jpg)
+
+### Relier toutes les stations
+
+L’algorithme de **Kruskal** sélectionne des liaisons pour connecter toutes les stations avec une longueur totale minimale, sans former de boucle. Les traits sont des liaisons géométriques entre stations.
+
+![Arbre couvrant obtenu avec l’algorithme de Kruskal sur les stations Vélib’.](docs/kruskal-velib.jpg)
+
+### Voir les zones de proximité
+
+Chaque cellule de **Voronoï** regroupe les points géographiquement plus proches d’une station que des autres. Ces zones donnent une lecture de la proximité à vol d’oiseau.
+
+![Cellules de Voronoï et stations Vélib’.](docs/voronoi-velib.jpg)
 
 ## Consulter les cartes
 
