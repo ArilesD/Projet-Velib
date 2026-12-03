@@ -6,6 +6,8 @@ Les cartes montrent les stations, leurs voisines et les zones géométriquement 
 
 **Outils :** Python, Folium, NumPy et SciPy.
 
+[Présentation du projet dans mon portfolio](https://ariles.pages.dev/#fiche-velib)
+
 ## Aperçus du projet
 
 Les trois vues utilisent les mêmes stations enregistrées le 20 janvier 2025.
